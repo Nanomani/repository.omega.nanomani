@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addon id="repository.nanomani" name="Nanomani Repository" version="1.0" provider-name="nanomani">
+    <requires>
+      <import addon="xbmc.gui" version="5.18.0" />
+    </requires>
     <extension point="xbmc.addon.repository" name="Nanomani Repository">
         <dir minversion="21.9.1">
             <info compressed="false">https://github.com/Nanomani/repository.nanomani/raw/main/addons.xml</info>
